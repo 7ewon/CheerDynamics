@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+build/
+dist/
+
+# 가상환경
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 데이터 (대용량 - LFS 또는 별도 호스팅 권장)
+data/raw/
+data/processed/
+*.mp4
+*.mov
+*.avi
+
+# 모델 파일 (MediaPipe가 자동 다운로드)
+*.tflite
+*.task
+
+# 로그
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
